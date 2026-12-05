@@ -140,16 +140,16 @@ function DecorativeFooter() {
   return (
     <footer
       aria-hidden="true"
-      className="pointer-events-none relative z-10 mx-auto flex w-full max-w-6xl shrink-0 items-end justify-between px-4 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:px-8 sm:pt-3 sm:pb-[max(0.75rem,env(safe-area-inset-bottom))] lg:px-12 lg:pb-4"
+      className="pointer-events-none relative z-10 mx-auto flex w-full max-w-6xl shrink-0 items-end justify-between px-4 pt-1 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:px-8 sm:pt-3 sm:pb-[max(0.75rem,env(safe-area-inset-bottom))] lg:px-12 lg:pb-4"
     >
       {/* 1. Left (Visible on all screens): Campaign Megaphone & Broadcast Waves */}
       <svg
-        width="180"
-        height="84"
+        width="220"
+        height="104"
         viewBox="0 0 180 84"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="h-[38px] w-[80px] shrink-0 text-[#141416]/[0.21] sm:h-[66px] sm:w-[140px] lg:h-[84px] lg:w-[180px]"
+        className="h-[44px] w-[92px] shrink-0 text-[#141416]/[0.21] min-[380px]:h-[50px] min-[380px]:w-[106px] sm:h-[80px] sm:w-[170px] lg:h-[104px] lg:w-[220px]"
       >
         <g
           stroke="currentColor"
@@ -169,12 +169,12 @@ function DecorativeFooter() {
 
       {/* 2. Flanking Left (md+ only): Social Feed & Analytics Phone */}
       <svg
-        width="180"
-        height="84"
+        width="220"
+        height="104"
         viewBox="0 0 180 84"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="hidden h-[38px] w-[80px] shrink-0 text-[#141416]/[0.20] md:block sm:h-[66px] sm:w-[140px] lg:h-[84px] lg:w-[180px]"
+        className="hidden h-[52px] w-[112px] shrink-0 text-[#141416]/[0.20] md:block sm:h-[80px] sm:w-[170px] lg:h-[104px] lg:w-[220px]"
       >
         <g
           stroke="currentColor"
@@ -195,12 +195,12 @@ function DecorativeFooter() {
 
       {/* 3. Center (Visible on all screens): Growth Analytics & Upward Arrow */}
       <svg
-        width="180"
-        height="84"
+        width="220"
+        height="104"
         viewBox="0 0 180 84"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="h-[38px] w-[80px] shrink-0 text-[#141416]/[0.22] sm:h-[66px] sm:w-[140px] lg:h-[84px] lg:w-[180px]"
+        className="h-[44px] w-[92px] shrink-0 text-[#141416]/[0.22] min-[380px]:h-[50px] min-[380px]:w-[106px] sm:h-[80px] sm:w-[170px] lg:h-[104px] lg:w-[220px]"
       >
         <g
           stroke="currentColor"
@@ -220,12 +220,12 @@ function DecorativeFooter() {
 
       {/* 4. Flanking Right (md+ only): Performance Target & Conversion Arrow */}
       <svg
-        width="180"
-        height="84"
+        width="220"
+        height="104"
         viewBox="0 0 180 84"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="hidden h-[38px] w-[80px] shrink-0 text-[#141416]/[0.20] md:block sm:h-[66px] sm:w-[140px] lg:h-[84px] lg:w-[180px]"
+        className="hidden h-[52px] w-[112px] shrink-0 text-[#141416]/[0.20] md:block sm:h-[80px] sm:w-[170px] lg:h-[104px] lg:w-[220px]"
       >
         <g
           stroke="currentColor"
@@ -244,12 +244,12 @@ function DecorativeFooter() {
 
       {/* 5. Right (Visible on all screens): Agency Laptop Dashboard & Creative Spark */}
       <svg
-        width="180"
-        height="84"
+        width="220"
+        height="104"
         viewBox="0 0 180 84"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="h-[38px] w-[80px] shrink-0 text-[#141416]/[0.21] sm:h-[66px] sm:w-[140px] lg:h-[84px] lg:w-[180px]"
+        className="h-[44px] w-[92px] shrink-0 text-[#141416]/[0.21] min-[380px]:h-[50px] min-[380px]:w-[106px] sm:h-[80px] sm:w-[170px] lg:h-[104px] lg:w-[220px]"
       >
         <g
           stroke="currentColor"
@@ -317,8 +317,8 @@ export default function App() {
           <div className="h-[4px] shrink-0" aria-hidden="true" />
           <Hero />
 
-          <main className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 py-2 sm:px-6 sm:py-4 lg:px-8">
-            <div className="mx-auto flex w-full max-w-[400px] flex-col gap-3 min-[481px]:max-w-none min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:justify-center min-[481px]:gap-4 min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
+          <main className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 py-1.5 sm:px-6 sm:py-4 lg:px-8">
+            <div className="mx-auto flex w-full max-w-[400px] flex-col gap-2.5 min-[481px]:max-w-none min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:justify-center min-[481px]:gap-4 min-[1025px]:grid min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
               {SOCIAL_LINKS.map((item) => (
                 <SocialCard key={item.id} item={item} onNavigate={navigate} />
               ))}
