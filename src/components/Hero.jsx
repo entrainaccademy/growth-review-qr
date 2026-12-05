@@ -6,7 +6,7 @@ export default function Hero() {
         alt="Entrain Growth Partners"
         width={337}
         height={90}
-        className="mx-auto h-12 w-auto select-none sm:h-20 lg:h-24"
+        className="mx-auto mt-6 h-12 w-auto select-none sm:mt-6 sm:h-20 lg:mt-8 lg:h-24"
         decoding="async"
       />
 
